@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="senha, gerador, segurança, aleatório, caracteres">
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" href="./assets/img/icons8-security-shield-48.png" type="image/png">
+</head>
+<body>
+  <img src="./assets/img/logo.png" alt="Gerador de Senhas logo" class="logo">
+  <main class="container-password">
+    <span>Tamanho <span id="valor"></span> caracteres</span>
+    <input id="slider" class="slider" type="range" min="4" max="25" value="15">
+
+    <button id="botaoGerar" class="button-cta" onclick="gerarSenha()">Gerar Senha</button>
+  </main>
+
+  <div class="container-password hide"onClick="copiarSenha()" id="container-password">
+    <span class="title">Senha Gerada:</span>
+    <span class="password" id="password"></span>
+    <span class="tooltip">Clique para copiar.☝️</span>
+    <span class="copisenha">Senha Copiada com sucesso!</span>
+  </div>
+
+  <script src="./assets/script.js"></script>
+</body>
+</html>
